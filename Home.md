@@ -19,4 +19,4 @@ Sort
 
 3. Reduce  - (key:sum(point), value:list(id))-> (key:"rank    ID:id    PT:sum(point)", value:null)
 
-![](https://github.com/ifibelieve/HadoopRankingServer/blob/master/wiki/result.tiff)
+[[https://github.com/ifibelieve/HadoopRankingServer/blob/master/wiki/result.tiff]]

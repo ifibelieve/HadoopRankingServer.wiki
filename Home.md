@@ -1,5 +1,7 @@
 HadoopRankingServer
 
+[[https://github.com/ifibelieve/HadoopRankingServer/blob/master/wiki/hadoopRanking.png]]
+
 Sum->Sort
 
 Sum 
